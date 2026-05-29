@@ -1,0 +1,3 @@
+[default]
+port = 8001
+limits = { file = "2 GiB", data-form = "2 GiB"}

@@ -1,0 +1,8 @@
+[workspace]
+members = [
+    "worker_api",
+    "client",
+    "backend", 
+    "shared"
+]
+resolver = "3"
